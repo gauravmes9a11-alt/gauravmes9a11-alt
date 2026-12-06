@@ -13,8 +13,8 @@
 [![Visitors](https://komarev.com/ghpvc/?username=gauravmes9a11-alt&label=Flight_Visits&color=00b4ff&style=for-the-badge&labelColor=0a1128)](https://github.com/gauravmes9a11-alt)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-00b4ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1128)](https://www.linkedin.com/in/gauravs-378954347)
 [![Email](https://img.shields.io/badge/Email-Flight_Comms-00b4ff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a1128)](mailto:gaurav.mes9a11@gmail.com)
-[![PES University](https://img.shields.io/badge/PES_University-B.Tech_AI%2FML_('24--'28)-00b4ff?style=for-the-badge&labelColor=0a1128)](https://pes.edu)
-[![Aerothon 2026 Winner](https://img.shields.io/badge/🏆_Aerothon_2026-Grand_Finale_Winner-00b4ff?style=for-the-badge&labelColor=0a1128)](https://github.com/gauravmes9a11-alt)
+[![PES University](https://img.shields.io/badge/PES_University-B.Tech_AI%2FML_2024--2028-00b4ff?style=for-the-badge&labelColor=0a1128)](https://pes.edu)
+[![Aerothon 2026 Winner](https://img.shields.io/badge/%F0%9F%8F%86_Aerothon_2026-Grand_Finale_Winner-00b4ff?style=for-the-badge&labelColor=0a1128)](https://github.com/gauravmes9a11-alt)
 
 <br/>
 
@@ -89,6 +89,10 @@
 
 ### 🤖 AI, Machine Learning & Computer Vision
 
+<a href="https://github.com/gauravmes9a11-alt/Maverick-AI"><img src="https://img.shields.io/badge/PROJECT-MAVERICK_AI-00b4ff?style=for-the-badge&logo=github&labelColor=30363d" alt="Maverick AI"/></a>
+<a href="https://github.com/gauravmes9a11-alt/Pump_Pulse"><img src="https://img.shields.io/badge/PROJECT-PUMP_PULSE-00b4ff?style=for-the-badge&logo=github&labelColor=30363d" alt="PumpPulse AI"/></a>
+<a href="https://github.com/gauravmes9a11-alt/data-quality-at-scale"><img src="https://img.shields.io/badge/PROJECT-DATA_QUALITY_AT_SCALE-00b4ff?style=for-the-badge&logo=github&labelColor=30363d" alt="Data Quality at Scale"/></a>
+<br/>
 <a href="https://github.com/gauravmes9a11-alt/PEIRL"><img src="https://img.shields.io/badge/PROJECT-PEIRL_SATELLITE_VISION-00b4ff?style=for-the-badge&logo=github&labelColor=30363d" alt="PEIRL"/></a>
 <a href="https://github.com/gauravmes9a11-alt/Drowsiness-Detector"><img src="https://img.shields.io/badge/PROJECT-DROWSINESS_DETECTOR-00b4ff?style=for-the-badge&logo=github&labelColor=30363d" alt="Drowsiness Detector"/></a>
 <a href="https://github.com/gauravmes9a11-alt/Real-Time-Object-Detection-with-YOLOv8"><img src="https://img.shields.io/badge/PROJECT-YOLOV8_OBJECT_DETECTION-00b4ff?style=for-the-badge&logo=github&labelColor=30363d" alt="Real Time Object Detection with YOLOv8"/></a>
@@ -115,8 +119,10 @@
 
 ### ⚙️ Software Engineering & Applied Tools
 
+<a href="https://github.com/gauravmes9a11-alt/Portblair"><img src="https://img.shields.io/badge/PROJECT-PORTBLAIR_PORTFOLIO-00b4a0?style=for-the-badge&logo=github&labelColor=30363d" alt="Portblair Interactive Portfolio"/></a>
 <a href="https://github.com/gauravmes9a11-alt/SVD-Steganography"><img src="https://img.shields.io/badge/PROJECT-SVD_STEGANOGRAPHY-00b4a0?style=for-the-badge&logo=github&labelColor=30363d" alt="SVD Steganography"/></a>
 <a href="https://github.com/gauravmes9a11-alt/SE-Lab-Projects"><img src="https://img.shields.io/badge/PROJECT-SE_LAB_PROJECTS-00b4a0?style=for-the-badge&logo=github&labelColor=30363d" alt="SE Lab Projects"/></a>
+<br/>
 <a href="https://github.com/gauravmes9a11-alt/38-meteor-dodge"><img src="https://img.shields.io/badge/PROJECT-38_METEOR_DODGE-00b4a0?style=for-the-badge&logo=github&labelColor=30363d" alt="38 Meteor Dodge"/></a>
 
 ---
@@ -126,17 +132,24 @@
 <div align="center">
 
 <a href="https://github.com/gauravmes9a11-alt/AeroPulse">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gauravmes9a11-alt&repo=AeroPulse&bg_color=0a1128&border_color=1e3a8a&title_color=00b4ff&text_color=c9d1d9&icon_color=38bdf8" alt="AeroPulse"/>
+  <img src="assets/pin-aeropulse.svg" width="415" alt="AeroPulse"/>
 </a>
 <a href="https://github.com/gauravmes9a11-alt/LAKD-Simulation">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gauravmes9a11-alt&repo=LAKD-Simulation&bg_color=0a1128&border_color=1e3a8a&title_color=00b4ff&text_color=c9d1d9&icon_color=38bdf8" alt="LAKD Simulation"/>
+  <img src="assets/pin-lakd.svg" width="415" alt="LAKD Simulation"/>
 </a>
 <br/>
 <a href="https://github.com/gauravmes9a11-alt/PEIRL">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gauravmes9a11-alt&repo=PEIRL&bg_color=0a1128&border_color=1e3a8a&title_color=00b4ff&text_color=c9d1d9&icon_color=38bdf8" alt="PEIRL"/>
+  <img src="assets/pin-peirl.svg" width="415" alt="PEIRL"/>
 </a>
 <a href="https://github.com/gauravmes9a11-alt/Drowsiness-Detector">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gauravmes9a11-alt&repo=Drowsiness-Detector&bg_color=0a1128&border_color=1e3a8a&title_color=00b4ff&text_color=c9d1d9&icon_color=38bdf8" alt="Drowsiness Detector"/>
+  <img src="assets/pin-drowsiness.svg" width="415" alt="Drowsiness Detector"/>
+</a>
+<br/>
+<a href="https://github.com/gauravmes9a11-alt/Maverick-AI">
+  <img src="assets/pin-maverick.svg" width="415" alt="Maverick AI"/>
+</a>
+<a href="https://github.com/gauravmes9a11-alt/Pump_Pulse">
+  <img src="assets/pin-pumppulse.svg" width="415" alt="PumpPulse AI"/>
 </a>
 
 </div>
@@ -148,8 +161,10 @@
 | 🛩️ **[AeroPulse](https://github.com/gauravmes9a11-alt/AeroPulse)** | Real-time aerospace telemetry analytics, flight dynamic modeling, and propulsion monitoring. | `Python` `Streamlit` `NumPy` `SciPy` | `● ACTIVE` |
 | 🛰️ **[LAKD-Simulation](https://github.com/gauravmes9a11-alt/LAKD-Simulation)** | Knowledge distillation architecture for variable-length autonomous UAV trajectory forecasting. | `PyTorch` `Deep Learning` `Python` | `● AIRBORNE` |
 | 🌍 **[PEIRL](https://github.com/gauravmes9a11-alt/PEIRL)** | Physics-guided cross-modal satellite image retrieval system built for national hackathons. | `PyTorch` `Computer Vision` `GIS` | `● DEPLOYED` |
+| 🧠 **[Maverick-AI](https://github.com/gauravmes9a11-alt/Maverick-AI)** | Local RAG document intelligence platform with n8n workflow automation and Qdrant vector search. | `Python` `n8n` `Qdrant` `Docker` | `● DEPLOYED` |
+| ⚡ **[Pump_Pulse](https://github.com/gauravmes9a11-alt/Pump_Pulse)** | Autonomous operations and anomaly-triage AI agent for fuel and EV forecourts. | `Python` `Gemini API` `FastAPI` `Vercel` | `● ACTIVE` |
 | ✈️ **[Flight-Management-System](https://github.com/gauravmes9a11-alt/Flight-Management-System)** | Interactive flight operations console: gate assignments, route planning, and fleet scheduling. | `Java` `OOP` `Algorithms` | `● OPERATIONAL` |
-| ⚡ **[Drowsiness-Detector](https://github.com/gauravmes9a11-alt/Drowsiness-Detector)** | Edge AI + hardware safety system using MediaPipe EAR and Arduino microcontrollers. | `Python` `MediaPipe` `OpenCV` `Arduino` | `● VERIFIED` |
+| 🛡️ **[Drowsiness-Detector](https://github.com/gauravmes9a11-alt/Drowsiness-Detector)** | Edge AI + hardware safety system using MediaPipe EAR and Arduino microcontrollers. | `Python` `MediaPipe` `OpenCV` `Arduino` | `● VERIFIED` |
 
 ---
 
@@ -157,8 +172,8 @@
 
 <div align="center">
 
-<img height="185" src="https://github-readme-stats.vercel.app/api?username=gauravmes9a11-alt&show_icons=true&hide_border=false&bg_color=0a1128&border_color=1e3a8a&title_color=00b4ff&icon_color=38bdf8&text_color=c9d1d9&ring_color=00b4ff" alt="GitHub Stats"/>
-<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gauravmes9a11-alt&layout=compact&langs_count=8&hide_border=false&bg_color=0a1128&border_color=1e3a8a&title_color=00b4ff&text_color=c9d1d9" alt="Top Languages"/>
+<img height="185" src="assets/github-stats.svg" alt="GitHub Stats"/>
+<img height="185" src="assets/top-langs.svg" alt="Top Languages"/>
 
 <br/>
 
@@ -172,7 +187,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gauravmes9a11-alt&bg_color=0a1128&color=38bdf8&line=00b4ff&point=ffffff&area=true&area_color=00b4ff&hide_border=true&title_color=00b4ff" alt="Activity Graph" width="100%"/>
+<img src="assets/activity-graph.svg" alt="Activity Graph" width="100%"/>
 
 </div>
 

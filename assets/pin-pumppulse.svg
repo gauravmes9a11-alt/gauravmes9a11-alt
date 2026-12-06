@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 134" width="430" height="134" role="img" aria-label="Pump_Pulse">
+  <defs>
+    <linearGradient id="pinBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d20"/>
+      <stop offset="100%" stop-color="#0a1128"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="429" height="133" rx="8" fill="url(#pinBg)" stroke="#1e3a8a" stroke-width="1.5"/>
+  <line x1="14" y1="1" x2="96" y2="1" stroke="#00b4ff" stroke-width="2"/>
+
+  <!-- Repo Icon -->
+  <g transform="translate(20, 20)" fill="none" stroke="#38bdf8" stroke-width="1.6">
+    <path d="M4 2h9a1 1 0 0 1 1 1v11l-4-2.2L6 14V3a1 1 0 0 1 1-1z" stroke-linejoin="round"/>
+  </g>
+  <text x="42" y="34" fill="#00b4ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15.5" font-weight="700">Pump_Pulse</text>
+
+  <rect x="344" y="18" width="66" height="20" rx="10" fill="#0f1f47" stroke="#1e3a8a"/>
+  <text x="377" y="31.5" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, Ubuntu, monospace" font-size="10">PUBLIC</text>
+
+  <text x="22" y="62" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.2">Autonomous operations &amp; anomaly-triage agent for fuel &amp;</text><text x="22" y="81" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.2">EV forecourts.</text>
+
+  <!-- Footer Metadata -->
+  <circle cx="27" cy="111" r="5" fill="#3572A5"/>
+  <text x="38" y="115" fill="#e2e8f0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Python</text>
+
+  <text x="175" y="115" fill="#94a3b8" font-family="Segoe UI, Ubuntu, monospace" font-size="12">★ 0</text>
+  <text x="235" y="115" fill="#94a3b8" font-family="Segoe UI, Ubuntu, monospace" font-size="12">⑂ 0</text>
+  <text x="410" y="115" text-anchor="end" fill="#38bdf8" font-family="Segoe UI, Ubuntu, monospace" font-size="10.5">MISSION READY</text>
+</svg>

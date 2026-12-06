@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 195" width="450" height="195" role="img" aria-label="gauravmes9a11-alt GitHub Stats">
+  <defs>
+    <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d20"/>
+      <stop offset="100%" stop-color="#0a1128"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="449" height="194" rx="8" fill="url(#stBg)" stroke="#1e3a8a" stroke-width="1.5"/>
+  <line x1="16" y1="1" x2="130" y2="1" stroke="#00b4ff" stroke-width="2"/>
+
+  <text x="24" y="32" fill="#00b4ff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700">
+    Gaurav's Flight Telemetry Stats
+  </text>
+  <line x1="24" y1="42" x2="295" y2="42" stroke="#1e3a8a" stroke-width="1"/>
+
+  <circle cx="28" cy="62" r="3.2" fill="#38bdf8"/><text x="40" y="66" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Annual Contributions:</text><text x="290" y="66" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, monospace" font-size="13" font-weight="700">150</text><circle cx="28" cy="87" r="3.2" fill="#00b4ff"/><text x="40" y="91" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Total Commits (All-Time):</text><text x="290" y="91" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, monospace" font-size="13" font-weight="700">150</text><circle cx="28" cy="112" r="3.2" fill="#7dd3fc"/><text x="40" y="116" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Owned / Public Repos:</text><text x="290" y="116" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, monospace" font-size="13" font-weight="700">21 / 26</text><circle cx="28" cy="137" r="3.2" fill="#38bdf8"/><text x="40" y="141" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Pull Requests · Stars:</text><text x="290" y="141" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, monospace" font-size="13" font-weight="700">7 PRs · 0 ★</text><circle cx="28" cy="162" r="3.2" fill="#93c5fd"/><text x="40" y="166" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12.5" font-weight="600">Streak (Cur / Best) · Flw:</text><text x="290" y="166" text-anchor="end" fill="#ffffff" font-family="Segoe UI, Ubuntu, monospace" font-size="13" font-weight="700">2d / 5d · 2</text>
+
+  <!-- Rank Gauge -->
+  <g transform="translate(375, 102)">
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#172554" stroke-width="6.5"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#00b4ff" stroke-width="6.5"
+      stroke-dasharray="226.19" stroke-dashoffset="49.76"
+      stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="6" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="22" font-weight="700">A</text>
+    <text x="0" y="54" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, Ubuntu, monospace" font-size="10">FLIGHT GRADE</text>
+  </g>
+</svg>
